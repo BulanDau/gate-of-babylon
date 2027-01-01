@@ -22,3 +22,9 @@ routing = 2
 
 2, ads-pixiv.net
 2, pixiv.org
+
+[Routing]
+name = Pixiv 图片代理路由
+routing = 0
+
+2, i.pixiv.re
